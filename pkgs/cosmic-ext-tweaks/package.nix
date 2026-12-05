@@ -14,16 +14,16 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-ext-tweaks";
-  version = "0.2.5-unstable-2026-11-07";
+  version = "0.2.6-unstable-2026-12-03";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "tweaks";
-    rev = "eb5299012eda0d5e163f5200315c90d5c1231289";
-    hash = "sha256-sosLKpPlmlStnjRUnnLpZxSbOe8Og6TnoVxsJeTrCmA=";
+    rev = "dcf900628a8e92fe2da1fdc93c89ba9669523cc0";
+    hash = "sha256-q68hgo5+lp1OwHE8K2VMRmmkK2hjvhuelN19q3QMkDg=";
   };
 
-  cargoHash = "sha256-8pGMau1XeAM4OAVSJH2r+N+X8fEuvuEqf0g+zeiTRM0=";
+  cargoHash = "sha256-QycuwHYBX1GCZaWyblwxPpaz0Bamz8x0bvAJNPdNCBk=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
