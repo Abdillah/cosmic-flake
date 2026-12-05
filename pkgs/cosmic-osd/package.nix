@@ -15,17 +15,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-osd";
-  version = "1.11.0-unstable-2026-11-06";
+  version = "1.12.0-unstable-2026-11-30";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-osd";
-    rev = "552753febb27baa2f54c6098033d4bd60a7473ed";
-    hash = "sha256-ewTXoqWDOLJSi8vKK0ImRzHfw1CbEVC3rKCP6vDimJs=";
+    rev = "8bd82f0ed66768fb0ccbef23073c3d893dde8ba4";
+    hash = "sha256-mq3RODgqOqDVxsr6XmZg7vdxnUeNYbZKSfB8rVAZHSk=";
   };
 
-  cargoHash = "sha256-xKgvlEqBf8uKKMdS9/RgLULfC16J6rqEWy25lQjv8NI=";
+  cargoHash = "sha256-cfj2RPocm+i2J35Pt2dfGil2n7E0eG6Ln0s9Jj9ZqNA=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
