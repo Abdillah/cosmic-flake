@@ -15,17 +15,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-term";
-  version = "1.11.0-unstable-2026-11-08";
+  version = "1.12.0-unstable-2026-12-09";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-term";
-    rev = "b209f70c3f0a53dc578df4aac01594c3ccc90449";
-    hash = "sha256-prl0AInJ3s+fhp5N5shTSM1Agld37HR1CHGureeBnMY=";
+    rev = "8fa75e1969875ba3b62dec815771bb8a6f39ed4f";
+    hash = "sha256-uS4jfjkuhCYOJc+Fv/s0o4AV7jF2faBDKNGiSlEXWQo=";
   };
 
-  cargoHash = "sha256-wJ7vS05NnJwxNlUqUASp4vmlo8XerR0Sunie4lqBoRM=";
+  cargoHash = "sha256-JUjHHCTypHqj/0F1vESx8/V6FI9kGd94P0OSZtDMqwQ=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
