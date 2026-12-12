@@ -18,17 +18,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "xdg-desktop-portal-cosmic";
-  version = "1.11.0-unstable-2026-11-18";
+  version = "1.12.0-unstable-2026-12-11";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "xdg-desktop-portal-cosmic";
-    rev = "7b0864c355ae383bc15527c69101fd09b64e5910";
-    hash = "sha256-INkpeEm46QOxOBTo+8RXftQw1LQ4VK+pUEUna0zxqI4=";
+    rev = "23c4aacda794dfa85c588b8df650c4f8d8822af7";
+    hash = "sha256-IF6Xve/ppTe0utQp4HOG77YLEce8/9SQn0ui5BB4DPs=";
   };
 
-  cargoHash = "sha256-smnV5LzXXvin8POa1oSSPoGjAfJILd17cZ6pETv341w=";
+  cargoHash = "sha256-P9uRzCUkSeeo75rzijBwwWMR0YmLr/UaT3OBErlqU1Y=";
 
   separateDebugInfo = true;
 

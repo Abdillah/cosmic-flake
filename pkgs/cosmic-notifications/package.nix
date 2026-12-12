@@ -12,17 +12,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-notifications";
-  version = "1.11.0-unstable-2026-11-11";
+  version = "1.12.0-unstable-2026-12-09";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-notifications";
-    rev = "6131f80143b9da28083ffe8946bfe3a6b29a4c97";
-    hash = "sha256-RmZABk4723cmgLP+Y+v99fo0Tc8gm412yA/J8BDm6kc=";
+    rev = "101e9baa9249dceb61f2bbfd38060d64fbe69685";
+    hash = "sha256-T7PSmjKK0j5TH+uYp+mxg4hudKBNPr4Avl1MUnBNH9c=";
   };
 
-  cargoHash = "sha256-jOX83VQVAlz9yQE1XraNBqwUq2BzFQmei91iuCTdvs4=";
+  cargoHash = "sha256-SQnaDPjOcyfGyB8U21TUvSUjv9feq3WbnxGdsDfH9V0=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
