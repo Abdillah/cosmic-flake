@@ -16,21 +16,21 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-edit";
-  version = "1.11.0-unstable-2026-11-11";
+  version = "1.12.0-unstable-2026-12-12";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-edit";
-    rev = "e14ce78d5add0cc33681ce4e55f5d947def2e6b2";
-    hash = "sha256-sMTrGv3LyIvwWQ12+UJFfly6NSXvnEC4MFfoaTst7ow=";
+    rev = "6af05023c17178c96834ec05dd286329100a4f45";
+    hash = "sha256-6KlYUZTWAoL8q4J5PyclkG9JeyyZloOIrie62xZg5Uw=";
   };
 
   postPatch = ''
     substituteInPlace justfile --replace-fail '#!/usr/bin/env' "#!$(command -v env)"
   '';
 
-  cargoHash = "sha256-Yjk9Z/l+vC1SA0E7Awo6ZTKLhsLiZ1HRJg10wUjyhl8=";
+  cargoHash = "sha256-gpVhcC9wPjGtCCSNgLioI2YCu6n9L0yNG3x9c620Swg=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
