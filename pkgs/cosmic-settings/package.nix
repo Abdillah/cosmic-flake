@@ -30,17 +30,17 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-settings";
-  version = "1.11.0-unstable-2026-11-21";
+  version = "1.12.0-unstable-2026-12-11";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-settings";
-    rev = "ee6ea8a325dc9fdd0df7e7e0a4313e270d82bd1c";
-    hash = "sha256-/y+2nrsJHS7+vh6eEjq4C3vQpjsTWZp3d+YC+/F3DsY=";
+    rev = "8ae4259182df322271f9f04f4ea5723ec084c0b7";
+    hash = "sha256-XupThR68yROqJ7EM66AwJ7sr4f3yw1aTgGEiVS8UYRw=";
   };
 
-  cargoHash = "sha256-etlrHrgpmG21DfMNmimdfnJT5dJK2iO8YWoatVqNi7w=";
+  cargoHash = "sha256-Hq7+0ahmnYWSG0768f9wGGSfV8DXVAhb8EeUEmBEVBg=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
