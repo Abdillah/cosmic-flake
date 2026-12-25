@@ -11,17 +11,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-panel";
-  version = "1.11.0-unstable-2026-11-18";
+  version = "1.12.0-unstable-2026-12-17";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-panel";
-    rev = "45340f50c8d59135646340f77566390832e8197e";
-    hash = "sha256-qBCQZOCgWjRVmu8KqSME2eoRfW78tL8bfWP7NAd5v/A=";
+    rev = "52b13c3c7d4c255ff662450a7f8edaadb50dcfc3";
+    hash = "sha256-vjyy06DAvUUmDl09yjbaQCapGbtL35SeGRdUmPdTBCc=";
   };
 
-  cargoHash = "sha256-UP3fUA+dOpuVWC+onjVsQBHqPRV94AcLpE4tBikzfjk=";
+  cargoHash = "sha256-QKodnWrfCsPo7ghPQpmLzfPP4SRv1KRi/APEtBe1BQQ=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
