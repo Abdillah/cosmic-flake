@@ -14,14 +14,14 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-bg";
-  version = "1.11.0-unstable-2026-11-12";
+  version = "1.12.0-unstable-2026-12-23";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-bg";
-    rev = "243990320904ac1f80f8888babd34e864f974bd0";
-    hash = "sha256-Tk+CFKDzIvYuabVLJ998J4x4OTGG+6YBkFO03oRkNNE=";
+    rev = "33a36235b7ac7974cc28c64c38ab85b17df6aba7";
+    hash = "sha256-cUc3AwFJfDYovy1JdJdHWCZb8vQLAyCSnoAeG/alawM=";
   };
 
   postPatch = ''
@@ -30,7 +30,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
       "${cosmic-wallpapers}/share/backgrounds/cosmic/orion_nebula_nasa_heic0601a.jpg"
   '';
 
-  cargoHash = "sha256-QBSKyHhtevaLM2v/1fRTMcveRsAtZ3DJYijeuzyLANQ=";
+  cargoHash = "sha256-ZMuBFfNzzj4Tr+MBxQ+mBU0VGi3NdJ+o2RlmW3yrGXo=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;

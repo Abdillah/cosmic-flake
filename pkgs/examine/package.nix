@@ -12,16 +12,16 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "examine";
-  version = "2.0.0-unstable-2026-09-10";
+  version = "3.0.0-unstable-2026-12-19";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "examine";
-    rev = "ab61dfac58ee1a1eb42e7f7358673a6d22d1c81d";
-    hash = "sha256-F7hKG3GpDfIRZ+OAl4pUHFYvOUB3bs08aEy00hXZtqY=";
+    rev = "70b03cf85503a5df2351c4cddeb57b3813251a17";
+    hash = "sha256-2+gMjnnv/O6n3oePG3GCkvQYxkfOY+rtuGvnGZ2nUTY=";
   };
 
-  cargoHash = "sha256-V+ClzaG7LnkOl84j5mVGJPTLVfaVqxaSH7ufmjXdwyM=";
+  cargoHash = "sha256-SqFOHiRaZNVUdYFCtZX+Yle1pjfKK8uD7oh+e4kgmgk=";
 
   nativeBuildInputs = [
     just

@@ -15,14 +15,14 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-session";
-  version = "1.11.0-unstable-2026-11-18";
+  version = "1.12.0-unstable-2026-12-23";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-session";
-    rev = "1de865b2b707b7dd670920a9529961d136bd63c8";
-    hash = "sha256-mLIqC95dsWid7SFwc6nW/ci5JenmrAje37+avpQMtaw=";
+    rev = "c59ef03e00cde886a8c692d535d61f97298fd771";
+    hash = "sha256-Yv1BW8a3iQsbcnOXWwBfHrWr/PTrndutXMah/4gVQyY=";
   };
 
   postPatch = ''
@@ -33,7 +33,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
       --replace-fail '/usr/bin/start-cosmic' "$out/bin/start-cosmic"
   '';
 
-  cargoHash = "sha256-kRpaNZocyT2KaPUqqdToWd+c8PI99nW1wH/bE/yttZ8=";
+  cargoHash = "sha256-qVIOaUf2ZuE8xJ+xNEWeP9iifzWbDerlEvtqW5FZVwU=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;

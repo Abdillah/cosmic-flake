@@ -26,17 +26,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-comp";
-  version = "1.11.0-unstable-2026-11-20";
+  version = "1.12.0-unstable-2026-12-23";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-comp";
-    rev = "0681eaf68324d2afd8cac175d1e10a22b7d34cdf";
-    hash = "sha256-nQkA1iPz4/qKVTDKYSRKy8l5bq56NNFmhiiNkfhuURc=";
+    rev = "2b5c481f8bd4ad8d6b9cce6a8c2e6837204a544d";
+    hash = "sha256-wLOtqo28JZPffPUhz0/fP9WUE1tanPFjlQWTgoFeeAU=";
   };
 
-  cargoHash = "sha256-8wGdRDw9lkWZfUoDJlkAYkn3YO03Hpvt7QiONuzFggM=";
+  cargoHash = "sha256-G3+PL2H+An2MKC4BIXiPE/MaKl+jUwsc1FBmYG3ORiA=";
 
   # Only default feature is systemd
   buildNoDefaultFeatures = !useSystemd;
