@@ -14,17 +14,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-workspaces-epoch";
-  version = "1.11.0-unstable-2026-11-18";
+  version = "1.12.0-unstable-2026-12-15";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-workspaces-epoch";
-    rev = "a07763430ba2952ccd1a5c6831c68b8852634859";
-    hash = "sha256-MwF5opIG2awyZ2AmW11Kgzi/PiAU0Hjn0A6HOWUFdnM=";
+    rev = "2d649141055844da53d8f76fe82b5bdf44b4517f";
+    hash = "sha256-z9kYD8XDdJSmF32qfMihT1HYjc86oD2SOox6zZbgPm4=";
   };
 
-  cargoHash = "sha256-pEmPnuwWVNSnvw17eAalhiZVjd05rt0zvOjSHlifOrE=";
+  cargoHash = "sha256-U/Fl1Hg1fKIXB8wooaMG6dbXauwjzZ7twvGOIraA6BU=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
