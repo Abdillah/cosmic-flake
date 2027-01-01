@@ -12,13 +12,13 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-applet-external-monitor-brightness";
-  version = "0.0.1-unstable-2026-09-12";
+  version = "0.0.1-unstable-2026-12-29";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "cosmic-ext-applet-external-monitor-brightness";
-    rev = "b068d5c4c2e604f79d48060cb2a53c926165bf4e";
-    hash = "sha256-REWwQ959n6T/4dWVORkVv9erzeAgUmSmPH2VutHL6mg=";
+    rev = "c9a464acb9fed1c2f13a300d35b683036ab1bf3c";
+    hash = "sha256-d8RoOFb8yNjZda1E03uQ/cueEi2JL9z6gGtPu2jU8i8=";
   };
 
   cargoHash = "sha256-k2RMMUmk1ExVA8tVeN033aLwFeU6wet6Lj0h0PPpwAg=";
