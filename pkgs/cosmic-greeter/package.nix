@@ -24,14 +24,14 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-greeter";
-  version = "1.11.0-unstable-2026-11-12";
+  version = "1.12.0-unstable-2026-12-29";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-greeter";
-    rev = "20af0633580052f9a6877b9934670c9d77149496";
-    hash = "sha256-YvjNKy42gFZ5+DkkrziUUQgeWMX/a557VgqC/LsirQA=";
+    rev = "a1fe45c72eeb19825933983c3817f6b40bcf1177";
+    hash = "sha256-m2t/+tPqNHN+ij4Eh2CYZykglRsea0EXaVVCD25nPAc=";
   };
 
   postPatch = ''
@@ -39,7 +39,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     substituteInPlace src/greeter.rs --replace-fail '/usr/bin/orca' '${lib.getExe orca}'
   '';
 
-  cargoHash = "sha256-UaWYEKyKxle/p+6MlxyVBzHRXo0uJfFOEb5p5uDOO90=";
+  cargoHash = "sha256-vaDf0SC+Xs13P+GXJ1CpEb8UHQl14sz/rtiw5X1hcPQ=";
 
   buildNoDefaultFeatures = true;
 
