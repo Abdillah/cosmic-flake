@@ -13,17 +13,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-files";
-  version = "1.11.0-unstable-2026-11-19";
+  version = "1.12.0-unstable-2026-12-22";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-files";
-    rev = "84a32e1eed33b1e017c8a653bfe1c2d5a13a711a";
-    hash = "sha256-bp2z2Pmb6NZDJEbZFCAag1SmjSWmUGVUhKdVF3nGvAc=";
+    rev = "667f8594689b98a51a05e02a57d624f8ad4c6380";
+    hash = "sha256-ar0vXHtEHzye4cAYDqCdBRpWUoLeaq9QZEVtzcDeS/c=";
   };
 
-  cargoHash = "sha256-H0T/5PP9RSOUG7OW+rD/7b6dAjDVePGDhJN1ENr76Pc=";
+  cargoHash = "sha256-0LalkC004L8wfQg4f73HJbtdK+0iklH6rAMXkF0jzRQ=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;

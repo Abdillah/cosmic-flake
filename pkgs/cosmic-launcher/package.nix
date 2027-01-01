@@ -11,17 +11,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-launcher";
-  version = "1.11.0-unstable-2026-11-06";
+  version = "1.12.0-unstable-2026-12-23";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-launcher";
-    rev = "29c1bac5e8f9f83b9e2cef03bb0259a04ffd7f2a";
-    hash = "sha256-jLmghW1GB0pmghXR/TqGTnS+q4Zj+eH+WZKkhMK1PwM=";
+    rev = "392a9b94c9a7f712e8266a43e9839eed194b550b";
+    hash = "sha256-Dkb6XPZUzgSdQmvncJ4tifDVT990T3VLId/LiEDnVP4=";
   };
 
-  cargoHash = "sha256-biKrqEXgQL8w5JpgBQsJugxbn+x9+fm45ZYccACW8H8=";
+  cargoHash = "sha256-r/pGJYMSRnBdMfyQedV6sX7PiQHKMU1Na91pjk2mulc=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;

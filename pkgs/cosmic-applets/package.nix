@@ -21,17 +21,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-applets";
-  version = "1.11.0-unstable-2026-11-20";
+  version = "1.12.0-unstable-2026-12-30";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-applets";
-    rev = "cb3ea91a4ac108848bdb2fdb5f6b568499fc89fc";
-    hash = "sha256-ApmgIq+rRwx2TMTstFUx2TqazVT2JM5wtOuwTqVWR2E=";
+    rev = "d33bc730801b84e2cc2a2a2f605edc12c24ac581";
+    hash = "sha256-+argp7bxzdEeRx8yKFe2vmXVHeiVZ4Ch1PLV+DwR4gI=";
   };
 
-  cargoHash = "sha256-8KgAt3HrdVnjTjzzQ+4L5oD2HOuCqNHiII5I2wfgUuE=";
+  cargoHash = "sha256-Yl1PJE8aJdxbVr94snrRueJXPORkKn10S2zmmyeSQQg=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;

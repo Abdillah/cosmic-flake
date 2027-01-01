@@ -22,17 +22,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cosmic-player";
-  version = "1.11.0-unstable-2026-10-20";
+  version = "1.12.0-unstable-2026-12-22";
 
   # nixpkgs-update: no auto update
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-player";
-    rev = "34a41f247a37eb681dd5c27c832e2d1f3c1dc1e4";
-    hash = "sha256-EZPxvdVo7KmkT3mG/L+4V3ohOKKMrWM1wywbO6nGWx4=";
+    rev = "fc80bb3cdbf30ac1c33b5ac92ab247b87c422d2a";
+    hash = "sha256-rx/okHppx+FyGNywybUsfFjog+ciYrNNUlTiSEnzCnA=";
   };
 
-  cargoHash = "sha256-Px+J8he6YMvWIpCBngnPVgId2nfA1Ed5v4cxZUJa10Q=";
+  cargoHash = "sha256-9mU2l53lNGnjUvJhsAsPifl9w3zKgzjSqmwVwmS7Gc8=";
 
   separateDebugInfo = true;
   __structuredAttrs = true;
